@@ -1,4 +1,4 @@
-# Hi! I'm Victoria 👋
+# Hi! I'm Viktoria 👋
 
 ### Software Developer | Python · C# · React · SQL
 
